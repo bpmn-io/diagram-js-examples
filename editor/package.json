@@ -6,7 +6,7 @@
   "scripts": {
     "all": "run-s build",
     "build": "webpack --mode production",
-    "dev": "webpack-dev-server --open",
+    "dev": "webpack serve",
     "start": "run-s dev"
   },
   "repository": {
@@ -37,7 +37,7 @@
     "npm-run-all2": "^9.0.0",
     "style-loader": "^4.0.0",
     "webpack": "^5.105.3",
-    "webpack-cli": "^7.0.0",
+    "webpack-cli": "^7.2.0",
     "webpack-dev-server": "^6.0.0"
   }
 }
