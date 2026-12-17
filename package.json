@@ -1,0 +1,11 @@
+{
+  "name": "diagram-js-examples",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "all": "npm run all --workspaces"
+  },
+  "workspaces": [
+    "editor"
+  ]
+}
