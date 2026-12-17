@@ -20,6 +20,9 @@ module.exports = {
       },
     ],
   },
+  devServer: {
+    open: true
+  },
   mode: 'development',
   devtool: 'source-map'
 };
